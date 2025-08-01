@@ -1,0 +1,78 @@
+body {
+  margin: 0;
+  font-family: 'Orbitron', sans-serif;
+  background: linear-gradient(to bottom right, #0f0f0f, #1a1a1a);
+  color: #fff;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.clock-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.clock-glass {
+  background: rgba(255, 255, 255, 0.05);
+  border: 2px solid rgba(255, 255, 255, 0.08);
+  padding: 50px 80px;
+  border-radius: 30px;
+  box-shadow: 0 0 40px rgba(0, 255, 255, 0.2), 0 0 80px rgba(255, 0, 255, 0.1);
+  backdrop-filter: blur(15px);
+  text-align: center;
+}
+
+.clock-time {
+  font-size: 4rem;
+  letter-spacing: 0.2rem;
+  margin: 0 0 20px 0;
+}
+
+.meridium {
+  font-size: 2rem;
+  vertical-align: super;
+}
+
+.clock-subtext {
+  font-size: 0.9rem;
+  color: #aaa;
+  letter-spacing: 0.2rem;
+  text-transform: uppercase;
+}
+
+/* Neon Colors */
+.neon-cyan {
+  color: #00ffff;
+  text-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff;
+}
+
+.neon-pink {
+  color: #ff00ff;
+  text-shadow: 0 0 10px #ff00ff, 0 0 20px #ff00ff;
+}
+
+.neon-green {
+  color: #00ff88;
+  text-shadow: 0 0 10px #00ff88, 0 0 20px #00ff88;
+  animation: pulse 1s infinite;
+}
+
+.neon-yellow {
+  color: #ffff00;
+  text-shadow: 0 0 10px #ffff00, 0 0 20px #ffff00;
+}
+
+/* Animation */
+@keyframes pulse {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.65;
+  }
+  100% {
+    opacity: 1;
+  }
+}
